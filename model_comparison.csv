@@ -1,0 +1,4 @@
+Model,RMSE,MAPE (%)
+XGBoost,14.83,4.85
+Prophet,22.51,5.88
+Baseline (7d MA),23.5,8.48

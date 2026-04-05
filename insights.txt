@@ -1,0 +1,17 @@
+============================================================
+  BUSINESS INSIGHTS REPORT
+============================================================
+
+📊  Average daily sales : 212 units
+📈  Promotion impact    : +17.9% lift vs non-promo days
+🗓   Peak weekday        : Wednesday   |  Slowest: Saturday
+📅  Peak month          : Month 4   |  Lowest: Month 9
+
+🏆  Best model          : XGBoost  (MAPE 4.8%, RMSE 14.8)
+
+💡  RECOMMENDATIONS:
+   • Schedule promotions around Saturdays to lift slow-day demand.
+   • Stock up for Month 4 (historical demand peak).
+   • Use XGBoost forecasts for replenishment planning.
+   • Re-train monthly as new sales data accumulates.
+============================================================
